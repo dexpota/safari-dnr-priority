@@ -21,6 +21,7 @@ const RULES = [
       resourceTypes: ["main_frame"]
     },
     action: {
+        type: "redirect",
         redirect: {
             url: "https://google.com"
         }
