@@ -6,7 +6,6 @@ let EXT_BUNDLE_ID = "\(HOST_BUNDLE_ID).DnrProbeWebExtension"
 let signingSettings: SettingsDictionary = [
     "CODE_SIGN_STYLE": "Automatic",
     "CODE_SIGN_IDENTITY": "Apple Development",
-    "DEVELOPMENT_TEAM": "",
 ]
 
 func host() -> Target {
