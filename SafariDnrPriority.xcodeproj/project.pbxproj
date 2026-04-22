@@ -1,0 +1,550 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0810308D5E9D171BBB7EDE94 /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B64A1456630B69D3ED0A8CE /* SafariServices.framework */; };
+		545B01A10F1AAC92B831EFD6 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6D7FC46032401D70F74872 /* SafariWebExtensionHandler.swift */; };
+		551B8D6D4DB5EB0BE67039D5 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = E320EFB41840A0C9FDF6E8C5 /* background.js */; };
+		66D021147540B6D7C0D2CDCF /* TuistBundle+DnrProbeWebExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DC16F4502AF1935ECACAE93 /* TuistBundle+DnrProbeWebExtension.swift */; };
+		A5253D8ABF8DA5424976B1C8 /* DnrProbeWebExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F0CB2CD675FC22B4A7D299F3 /* DnrProbeWebExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C74E047E91583A8DA5672E87 /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B64A1456630B69D3ED0A8CE /* SafariServices.framework */; };
+		DA8BEAE68FC263CDBB232C48 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7181D7E951AE6607158EDBC9 /* App.swift */; };
+		FCE3ED91D8D798F33597566A /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = DE202669191694B06DDDC0BB /* manifest.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8F958298998B73B0600F857D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 77714B9BAFC221195248B8E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA06FEE7E27236ADDD168C84;
+			remoteInfo = DnrProbeWebExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7FB72685019A5109707F6E1C /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA490DD1F2BE72A6FE1A45C8 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstSubfolderSpec = 13;
+			files = (
+				A5253D8ABF8DA5424976B1C8 /* DnrProbeWebExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F23C20D76B295976B396720C /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0193B095D6D6B5A2D96B7DD0 /* SafariDnrPriorityHost.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SafariDnrPriorityHost.entitlements; sourceTree = "<group>"; };
+		240495A4692DA1E0B76EA13C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5FE9E4A2920AF725F7741EF2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6B64A1456630B69D3ED0A8CE /* SafariServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafariServices.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework; sourceTree = DEVELOPER_DIR; };
+		7181D7E951AE6607158EDBC9 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		75F8A025A5340C46D5A94459 /* DnrProbeWebExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DnrProbeWebExtension.entitlements; sourceTree = "<group>"; };
+		809545E2BE9F6AA355584C85 /* SafariDnrPriorityHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SafariDnrPriorityHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DC16F4502AF1935ECACAE93 /* TuistBundle+DnrProbeWebExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+DnrProbeWebExtension.swift"; sourceTree = "<group>"; };
+		DE202669191694B06DDDC0BB /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		E320EFB41840A0C9FDF6E8C5 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = background.js; sourceTree = "<group>"; };
+		EE6D7FC46032401D70F74872 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		F0CB2CD675FC22B4A7D299F3 /* DnrProbeWebExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DnrProbeWebExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DDA3AE5A1FBAD1DBE5415CAC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0810308D5E9D171BBB7EDE94 /* SafariServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FDFF9D20A87817B2385785F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C74E047E91583A8DA5672E87 /* SafariServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		14CA86A90C8D9351F822809C /* SafariDnrPriorityHost */ = {
+			isa = PBXGroup;
+			children = (
+				7181D7E951AE6607158EDBC9 /* App.swift */,
+				5FE9E4A2920AF725F7741EF2 /* Info.plist */,
+				0193B095D6D6B5A2D96B7DD0 /* SafariDnrPriorityHost.entitlements */,
+			);
+			path = SafariDnrPriorityHost;
+			sourceTree = "<group>";
+		};
+		2F0336B4A3691CB89C393000 /* Derived */ = {
+			isa = PBXGroup;
+			children = (
+				A0819DA41627E28E63B6B5B6 /* Sources */,
+			);
+			path = Derived;
+			sourceTree = "<group>";
+		};
+		549897DCE69567A1EF68EEE0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E320EFB41840A0C9FDF6E8C5 /* background.js */,
+				DE202669191694B06DDDC0BB /* manifest.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		54D895C12C65F5EE130EF6CA = {
+			isa = PBXGroup;
+			children = (
+				5F7F61BE3AB22481D36B5887 /* Products */,
+				918F816B65888CF3A3F5A9C7 /* Project */,
+				FFF52CB43BE1FEDCF4FD330D /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		5F7F61BE3AB22481D36B5887 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F0CB2CD675FC22B4A7D299F3 /* DnrProbeWebExtension.appex */,
+				809545E2BE9F6AA355584C85 /* SafariDnrPriorityHost.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		918F816B65888CF3A3F5A9C7 /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				2F0336B4A3691CB89C393000 /* Derived */,
+				D79E6F3E62AFF1042C249BE2 /* DnrProbeWebExtension */,
+				14CA86A90C8D9351F822809C /* SafariDnrPriorityHost */,
+			);
+			name = Project;
+			sourceTree = "<group>";
+		};
+		A0819DA41627E28E63B6B5B6 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				9DC16F4502AF1935ECACAE93 /* TuistBundle+DnrProbeWebExtension.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		D79E6F3E62AFF1042C249BE2 /* DnrProbeWebExtension */ = {
+			isa = PBXGroup;
+			children = (
+				549897DCE69567A1EF68EEE0 /* Resources */,
+				75F8A025A5340C46D5A94459 /* DnrProbeWebExtension.entitlements */,
+				240495A4692DA1E0B76EA13C /* Info.plist */,
+				EE6D7FC46032401D70F74872 /* SafariWebExtensionHandler.swift */,
+			);
+			path = DnrProbeWebExtension;
+			sourceTree = "<group>";
+		};
+		FFF52CB43BE1FEDCF4FD330D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6B64A1456630B69D3ED0A8CE /* SafariServices.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		14BB00D9C902DD7051DD28DA /* SafariDnrPriorityHost */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38E1E5F546ED0184C6CB5FAE /* Build configuration list for PBXNativeTarget "SafariDnrPriorityHost" */;
+			buildPhases = (
+				F2E7D7F87E77B24D7611B3D0 /* Sources */,
+				83B144A042D1832ADC18CBF9 /* Resources */,
+				DA490DD1F2BE72A6FE1A45C8 /* Embed Foundation Extensions */,
+				DDA3AE5A1FBAD1DBE5415CAC /* Frameworks */,
+				7FB72685019A5109707F6E1C /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAF3A36D6950E1CA97BF61A1 /* PBXTargetDependency */,
+			);
+			name = SafariDnrPriorityHost;
+			packageProductDependencies = (
+			);
+			productName = SafariDnrPriorityHost;
+			productReference = 809545E2BE9F6AA355584C85 /* SafariDnrPriorityHost.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EA06FEE7E27236ADDD168C84 /* DnrProbeWebExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 326A27D136008CF712FE8C06 /* Build configuration list for PBXNativeTarget "DnrProbeWebExtension" */;
+			buildPhases = (
+				08D1C32DBCF4E485A36D14BF /* Sources */,
+				6CC6D75793F448339B16276D /* Resources */,
+				FDFF9D20A87817B2385785F2 /* Frameworks */,
+				F23C20D76B295976B396720C /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DnrProbeWebExtension;
+			packageProductDependencies = (
+			);
+			productName = DnrProbeWebExtension;
+			productReference = F0CB2CD675FC22B4A7D299F3 /* DnrProbeWebExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		77714B9BAFC221195248B8E2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 4E2496CDBA4429B879532368 /* Build configuration list for PBXProject "SafariDnrPriority" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 54D895C12C65F5EE130EF6CA;
+			productRefGroup = 5F7F61BE3AB22481D36B5887 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EA06FEE7E27236ADDD168C84 /* DnrProbeWebExtension */,
+				14BB00D9C902DD7051DD28DA /* SafariDnrPriorityHost */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6CC6D75793F448339B16276D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				551B8D6D4DB5EB0BE67039D5 /* background.js in Resources */,
+				FCE3ED91D8D798F33597566A /* manifest.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83B144A042D1832ADC18CBF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		08D1C32DBCF4E485A36D14BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66D021147540B6D7C0D2CDCF /* TuistBundle+DnrProbeWebExtension.swift in Sources */,
+				545B01A10F1AAC92B831EFD6 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2E7D7F87E77B24D7611B3D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA8BEAE68FC263CDBB232C48 /* App.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FAF3A36D6950E1CA97BF61A1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DnrProbeWebExtension;
+			target = EA06FEE7E27236ADDD168C84 /* DnrProbeWebExtension */;
+			targetProxy = 8F958298998B73B0600F857D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F7385EC02406A2E2D11D8AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SafariDnrPriorityHost/SafariDnrPriorityHost.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = SafariDnrPriorityHost/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SafariDnrPriorityHost;
+				PRODUCT_NAME = SafariDnrPriorityHost;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		275F45A296D7D69DD071BDB8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		7786910356ECFBE95F66E88F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7CB44073E603104C11B239E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DnrProbeWebExtension/DnrProbeWebExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = DnrProbeWebExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SafariDnrPriorityHost.DnrProbeWebExtension;
+				PRODUCT_NAME = DnrProbeWebExtension;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C44CDE974D2CE39914577974 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SafariDnrPriorityHost/SafariDnrPriorityHost.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = SafariDnrPriorityHost/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SafariDnrPriorityHost;
+				PRODUCT_NAME = SafariDnrPriorityHost;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CC6BD56BCD987670AAE2650F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DnrProbeWebExtension/DnrProbeWebExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = DnrProbeWebExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SafariDnrPriorityHost.DnrProbeWebExtension;
+				PRODUCT_NAME = DnrProbeWebExtension;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		326A27D136008CF712FE8C06 /* Build configuration list for PBXNativeTarget "DnrProbeWebExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CB44073E603104C11B239E1 /* Debug */,
+				CC6BD56BCD987670AAE2650F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		38E1E5F546ED0184C6CB5FAE /* Build configuration list for PBXNativeTarget "SafariDnrPriorityHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F7385EC02406A2E2D11D8AA /* Debug */,
+				C44CDE974D2CE39914577974 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4E2496CDBA4429B879532368 /* Build configuration list for PBXProject "SafariDnrPriority" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				275F45A296D7D69DD071BDB8 /* Debug */,
+				7786910356ECFBE95F66E88F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 77714B9BAFC221195248B8E2 /* Project object */;
+}
